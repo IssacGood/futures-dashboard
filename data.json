@@ -1,7 +1,20 @@
 {
-  "updated": "2026-12-07 22:31:41",
+  "updated": "2026-12-08 21:10:27",
   "source": "https://www.taifex.com.tw/cht/3/futContractsDate",
   "records": [
+    {
+      "date": "2026/12/08",
+      "foreign": -97085,
+      "foreign_chg": -107,
+      "itrust": 96981,
+      "itrust_chg": -55,
+      "dealer": -1790,
+      "dealer_chg": 130,
+      "total": -1894,
+      "total_chg": -32,
+      "futures": null,
+      "futures_chg": null
+    },
     {
       "date": "2026/12/07",
       "foreign": -96978,
